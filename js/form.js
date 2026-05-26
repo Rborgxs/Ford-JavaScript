@@ -1,13 +1,12 @@
 //Feito por Ronyel Borges
 
 class Contato {
-    constructor(nome, sobrenome, email, cpf, telefone, contato){
+    constructor(nome, email, telefone, contato, mensagem){
         this.nome = nome;
-        this.sobrenome = sobrenome;
         this.email = email;
-        this.cpf = cpf;
         this.telefone = telefone;
         this.contato = contato;
+        this.mensagem = mensagem;
     }
 }
 
@@ -15,14 +14,18 @@ function Post(form) {
     event.preventDefault();
     let data = new Contato(
         form.elements.namedItem("nome").value,
-        form.elements.namedItem("sobrenome").value, 
         form.elements.namedItem("email").value, 
-        form.elements.namedItem("cpf").value, 
         form.elements.namedItem("telefone").value, 
-        form.elements.namedItem("contato").value
+        form.elements.namedItem("contato").value,
+        form.elements.namedItem("mensagem").value
     );
-    console.log(data); 
     Enviar(data.nome);
+    console.log("DADOS DO USUÁRIO"); 
+    console.log(`- Nome : ${data.nome}`); 
+    console.log(`- Email : ${data.email}`); 
+    console.log(`- Telefone : ${data.telefone}`); 
+    console.log(`- Tipo de Contato : ${data.contato}`); 
+    console.log(`- Mensagem : ${data.mensagem}`); 
 }
 
 function Enviar(nome) {
