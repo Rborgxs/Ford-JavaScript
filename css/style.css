@@ -13,6 +13,7 @@ html {
 div#carousel {
     height: 46vh;
     width: 100%;
+    position: relative;
      max-height: 628px;
     -webkit-transition: all .3s ease-in-out;
     -moz-transition: all .3s ease-in-out;
@@ -29,6 +30,38 @@ div#carousel-title  {
     margin-top: 10px;
     margin-bottom: 10px;
     font-weight: bold;
+}
+
+#carousel-link {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    cursor: default;
+}
+
+#botao-voltar, #botao-proximo {
+    position: absolute;
+    top: 50%;
+    cursor: pointer;
+    width: 4rem;
+    height: 4rem;
+    border: solid #ececec 2px;
+}
+#botao-voltar:hover, #botao-proximo:hover {
+    transition: 300ms;
+}
+
+#botao-voltar:active, #botao-proximo:active {
+    background-color: #ccc;
+    transition: 0s;
+}
+
+#botao-voltar {
+    left: 6rem;
+}
+
+#botao-proximo {
+    right: 6rem;
 }
 
 header ul {
